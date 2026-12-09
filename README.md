@@ -1,10 +1,10 @@
-# Explainable Hospital Readmission Prediction & Healthcare Data Analytics
+# Explainable hospital readmission prediction & healthcare data analytics
 
 An end-to-end reproducible research portfolio project investigating early readmission among historical inpatient encounters involving patients with diabetes. Combines statistical exploration, machine learning, uncertainty quantification, model explainability and an aggregate-only analytics dashboard.
 
-**Version 1.0 — Baseline research:** Full-cohort experiment completed in Google Colab. Aggregate results, figures and run metadata are included. This is an educational research project, not a clinical decision tool.
+**Status:** Full-cohort experiment completed in Google Colab. Aggregate results, figures and run metadata are included. This is an educational research project, not a clinical decision tool.
 
-## Reproduce the experiment — Google Colab (optional)
+## Quick start — Google Colab (no local installation)
 
 1. Download `notebooks/Hospital_Readmission_Analytics.ipynb` from this repository.
 2. Open [Google Colab](https://colab.research.google.com/), choose File → Upload notebook, and select the file.
