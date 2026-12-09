@@ -1,0 +1,28 @@
+{
+  "dataset": "UCI Diabetes 130-US Hospitals (1999\u20132008)",
+  "dataset_doi": "10.24432/C5230J",
+  "data_sha256": "0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97",
+  "raw_encounters": 101766,
+  "cohort_encounters": 99343,
+  "cohort_patients": 69990,
+  "early_readmission_rate": 0.11388824577474005,
+  "seed": 42,
+  "fast_mode": false,
+  "selected_model": "Hist gradient boosting",
+  "selection_metric": "validation average precision",
+  "threshold": 0.08,
+  "threshold_rule": "validation maximum F2",
+  "shap_model": "XGBoost",
+  "shap_sample": 600,
+  "split": "60/20/20 approximately by patient groups",
+  "python": "3.13.18",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "shap": "0.50.0",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2"
+  }
+}
