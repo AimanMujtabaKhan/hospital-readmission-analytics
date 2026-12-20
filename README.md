@@ -1,8 +1,5 @@
 # Explainable hospital readmission prediction & healthcare data analytics
 
-An end-to-end reproducible research portfolio project investigating early readmission among historical inpatient encounters involving patients with diabetes. Combines statistical exploration, machine learning, uncertainty quantification, model explainability and an aggregate-only analytics dashboard.
-
-**Status:** Full-cohort experiment completed in Google Colab. Aggregate results, figures and run metadata are included. This is an educational research project, not a clinical decision tool.
 
 ## Quick start — Google Colab (no local installation)
 
